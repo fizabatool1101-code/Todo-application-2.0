@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="A clean daily task planner.">
+  <title>My Daily Tasks | Todo Application</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="#" aria-label="My Daily Tasks home">
+      <span class="brand-mark">✓</span>
+      <span>day<span class="brand-light">list</span></span>
+    </a>
+    <span class="header-note">A little progress every day.</span>
+  </header>
+
+  <main class="container">
+    <section class="intro" aria-labelledby="page-title">
+      <p class="eyebrow">YOUR PERSONAL PLANNER</p>
+      <h1 id="page-title">My Daily Tasks<span>.</span></h1>
+      <p class="subtitle">Make space for what matters. One task at a time.</p>
+    </section>
+
+    <section class="summary" aria-label="Task summary">
+      <article class="summary-card">
+        <span class="summary-icon purple">▦</span>
+        <div><p class="summary-label">Total tasks</p><p class="summary-number">05</p></div>
+      </article>
+      <article class="summary-card">
+        <span class="summary-icon green">✓</span>
+        <div><p class="summary-label">Completed</p><p class="summary-number">02</p></div>
+      </article>
+      <article class="summary-card">
+        <span class="summary-icon orange">◷</span>
+        <div><p class="summary-label">In progress</p><p class="summary-number">03</p></div>
+      </article>
+    </section>
+
+    <section class="panel add-panel" aria-labelledby="add-heading">
+      <div class="section-heading">
+        <div><p class="eyebrow">GET THINGS DONE</p><h2 id="add-heading">Add a new task</h2></div>
+        <span class="heading-plus">＋</span>
+      </div>
+      <form class="task-form">
+        <div class="field task-field">
+          <label for="task-title">Task title</label>
+          <input id="task-title" name="task-title" type="text" placeholder="What do you need to do?">
+        </div>
+        <div class="field">
+          <label for="due-date">Due date</label>
+          <input id="due-date" name="due-date" type="date">
+        </div>
+        <div class="field">
+          <label for="priority">Priority</label>
+          <select id="priority" name="priority">
+            <option value="">Select priority</option>
+            <option>Low</option><option>Medium</option><option>High</option>
+          </select>
+        </div>
+        <button class="add-button" type="button">＋ Add Task</button>
+      </form>
+      <p class="form-note">This is a static first version. Task actions will be enabled in a later exercise.</p>
+    </section>
+
+    <section class="panel tasks-panel" aria-labelledby="tasks-heading">
+      <div class="tasks-top">
+        <div><p class="eyebrow">YOUR WORKSPACE</p><h2 id="tasks-heading">Today's tasks</h2></div>
+        <span class="task-count">5 tasks</span>
+      </div>
+      <nav class="filters" aria-label="Filter tasks">
+        <button class="filter active" type="button">All <span>5</span></button>
+        <button class="filter" type="button">Active <span>3</span></button>
+        <button class="filter" type="button">Completed <span>2</span></button>
+      </nav>
+      <ul class="task-list">
+        <li class="task-item">
+          <input type="checkbox" id="task1" checked><label class="check-label" for="task1"></label>
+          <div class="task-content"><h3 class="done">Review HTML semantic elements</h3><p>Due: 26 Dec 2026</p></div>
+          <span class="priority medium">Medium</span><div class="task-actions"><button type="button">Edit</button><button type="button" class="delete">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" id="task2"><label class="check-label" for="task2"></label>
+          <div class="task-content"><h3>Complete CSS styling</h3><p>Due: 27 Dec 2026</p></div>
+          <span class="priority high">High</span><div class="task-actions"><button type="button">Edit</button><button type="button" class="delete">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" id="task3"><label class="check-label" for="task3"></label>
+          <div class="task-content"><h3>Test mobile responsiveness</h3><p>Due: 28 Dec 2026</p></div>
+          <span class="priority high">High</span><div class="task-actions"><button type="button">Edit</button><button type="button" class="delete">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" id="task4" checked><label class="check-label" for="task4"></label>
+          <div class="task-content"><h3 class="done">Create project folder structure</h3><p>Due: 26 Dec 2026</p></div>
+          <span class="priority low">Low</span><div class="task-actions"><button type="button">Edit</button><button type="button" class="delete">Delete</button></div>
+        </li>
+        <li class="task-item">
+          <input type="checkbox" id="task5"><label class="check-label" for="task5"></label>
+          <div class="task-content"><h3>Upload project to GitHub</h3><p>Due: 30 Dec 2026</p></div>
+          <span class="priority medium">Medium</span><div class="task-actions"><button type="button">Edit</button><button type="button" class="delete">Delete</button></div>
+        </li>
+      </ul>
+    </section>
+  </main>
+
+  <footer class="site-footer"><p>Made for a more organized day <span>♥</span></p><p>My Daily Tasks · Todo Application</p></footer>
+</body>
+</html>
